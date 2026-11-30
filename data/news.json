@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-11-30T01:25:20+02:00",
-  "editionSlot": "Morning Edition (08:00 IST)",
-  "nextUpdateSlot": "Evening Edition (20:00 IST)",
+  "lastUpdated": "2026-11-30T19:35:07+02:00",
+  "editionSlot": "Evening Edition (20:00 IST)",
+  "nextUpdateSlot": "Morning Edition (08:00 IST)",
   "statusSummary": {
     "stage": "Finalizing Agreement / Medical & Contract Sign-Off",
     "leadCandidate": "Ran Ben Shimon",
@@ -116,6 +116,21 @@
     }
   ],
   "dispatches": [
+    {
+      "id": "2026-11-30-pm",
+      "date": "2026-11-30",
+      "slot": "Evening Edition",
+      "time": "20:00 IST",
+      "tag": "AUTOMATED WIRE",
+      "tier": "Live Feed",
+      "title": "Evening Edition: Maccabi Haifa is the runner-up after a victory over Maccabi Netanya and will play next season in the Europa League • The numbers and data on the previous season - Haifa - The News Corporation of Haifa and the surrounding area - haipo.co.il",
+      "source": "haipo.co.il",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE82QVNUcVYwX1dpWTRSa2hDZUswT0pZdUpIc1BPSHF6U2pPZFlQYjJnZ3IyaVM3N3plVVZKOEVGS0R3VVZ5bi0zR1JB?oc=5",
+      "excerpt": "Twice-daily automated newsroom update (20:00 IST) tracking Maccabi Haifa's head coach appointment process.",
+      "details": [
+        "Automated twice-daily newsroom sync verified latest Israeli Premier League coaching reports."
+      ]
+    },
     {
       "id": "2026-11-30-am",
       "date": "2026-11-30",
