@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T23:10:11+02:00",
+  "lastUpdated": "2026-12-13T22:30:27+02:00",
   "editionSlot": "Evening Edition (20:00 IST)",
   "nextUpdateSlot": "Morning Edition (08:00 IST)",
   "statusSummary": {
@@ -116,6 +116,22 @@
     }
   ],
   "dispatches": [
+    {
+      "id": "2026-12-13-pm",
+      "date": "2026-12-13",
+      "slot": "Evening Edition",
+      "time": "20:00 IST",
+      "tag": "AUTOMATED WIRE",
+      "tier": "Live Feed",
+      "title": "Evening Edition: Amir Nussbaum, the new coach of the Maccabi Haifa youth team - haipo.co.il",
+      "source": "haipo.co.il",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBQa1BGaDl3MWVoVWNXam5pTWJuR2xOZ2t6dHJVZC1IcHNfWXBRUHowa284UnR3bE5GMmN5bmtqTGRWTFVCRVRZVFpn?oc=5",
+      "excerpt": "Twice-daily automated newsroom update (20:00 IST) tracking Maccabi Haifa's head coach appointment process.",
+      "details": [
+        "haipo.co.il: Goalkeeper coach Giora Antman was released from Maccabi Haifa - haipo.co.il",
+        "haipo.co.il: Elisha Levy will end his position as coach of Hapoel Haifa at the end of the season - haipo.co.il"
+      ]
+    },
     {
       "id": "2026-12-12-pm",
       "date": "2026-12-12",
