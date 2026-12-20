@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-20T13:17:06+02:00",
-  "editionSlot": "Morning Edition (08:00 IST)",
-  "nextUpdateSlot": "Evening Edition (20:00 IST)",
+  "lastUpdated": "2026-12-20T22:50:21+02:00",
+  "editionSlot": "Evening Edition (20:00 IST)",
+  "nextUpdateSlot": "Morning Edition (08:00 IST)",
   "statusSummary": {
     "stage": "Finalizing Agreement / Medical & Contract Sign-Off",
     "leadCandidate": "Ran Ben Shimon",
@@ -116,6 +116,21 @@
     }
   ],
   "dispatches": [
+    {
+      "id": "2026-12-20-pm",
+      "date": "2026-12-20",
+      "slot": "Evening Edition",
+      "time": "20:00 IST",
+      "tag": "AUTOMATED WIRE",
+      "tier": "Live Feed",
+      "title": "Evening Edition: Goalkeeper coach Giora Antman was released from Maccabi Haifa - haipo.co.il",
+      "source": "haipo.co.il",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9WMU02SmlVV0lNSFB2U3NKdnRXTk5XZkpiQ3YwcWRwVkpDVWpNR1FGSXM1Sm82SXNlaVZnNl91OUZvQ1FWdmdibA?oc=5",
+      "excerpt": "Twice-daily automated newsroom update (20:00 IST) tracking Maccabi Haifa's head coach appointment process.",
+      "details": [
+        "Automated twice-daily newsroom sync verified latest Israeli Premier League coaching reports."
+      ]
+    },
     {
       "id": "2026-12-20-am",
       "date": "2026-12-20",
