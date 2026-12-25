@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-25T14:44:05+02:00",
-  "editionSlot": "Evening Edition (20:00 IST)",
-  "nextUpdateSlot": "Morning Edition (08:00 IST)",
+  "lastUpdated": "2026-12-26T00:15:21+02:00",
+  "editionSlot": "Morning Edition (08:00 IST)",
+  "nextUpdateSlot": "Evening Edition (20:00 IST)",
   "statusSummary": {
     "stage": "Finalizing Agreement / Medical & Contract Sign-Off",
     "leadCandidate": "Ran Ben Shimon",
@@ -116,6 +116,22 @@
     }
   ],
   "dispatches": [
+    {
+      "id": "2026-12-26-am",
+      "date": "2026-12-26",
+      "slot": "Morning Edition",
+      "time": "08:00 IST",
+      "tag": "AUTOMATED WIRE",
+      "tier": "Live Feed",
+      "title": "Morning Edition: Cory Carr Appointed Player Development Coach - מכבי תל אביב כדורסל",
+      "source": "מכבי תל אביב כדורסל",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBtQUNOaVpISVlWcFBVbk9uZnBlU1diZHVqS3lPUF8ybDJVclZBMHlDa0h0dXRhQlp2MU9vSEJVYzFOU0p3WDNIZG5ZblgwNjdCTkJmT0tGc1BESDg4aG5ndTdyRUlfZzRVamRzV0c1S0JkYWc0bU5QWkh3?oc=5",
+      "excerpt": "Twice-daily automated newsroom update (08:00 IST) tracking Maccabi Haifa's head coach appointment process.",
+      "details": [
+        "haipo.co.il: Maccabi Haifa in the Shadow of War: Barak Bachar will coach the team next season as well • Lior Refaalov will be a professional manager - Haifa News Corporation - Haifa and the surrounding area - haipo.co.il",
+        "מועדון הכדורגל מכבי תל אביב: MTA’s Alberman: “It’s not stats that count” - מועדון הכדורגל מכבי תל אביב"
+      ]
+    },
     {
       "id": "2026-12-25-pm",
       "date": "2026-12-25",
